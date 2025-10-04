@@ -1,0 +1,256 @@
+<?php get_header(); ?>
+<main id="main" class="">
+   <div id="content" class="content-area page-wrapper" role="main">
+      <div class="row row-main">
+         <div class="large-12 col">
+            <div class="col-inner">
+               <section class="section" id="section_491416221">
+                  <div class="bg section-bg fill bg-fill bg-loaded">
+                  </div>
+                  <div class="section-content relative">
+                     <div class="container section-title-container">
+                        <h3 class="section-title section-title-center"><b></b><span class="section-title-main" style="color:rgb(0, 191, 255);">TIÊU ĐIỂM TƯỚNG</span><b></b></h3>
+                     </div>
+                     <div class="row" id="row-1523230506">
+                        <div id="col-2081524259" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1723251857">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img fetchpriority="high" decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_1723251857 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1977544928" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_2093264849">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_2093264849 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1626312550" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_349767165">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_349767165 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1620962770" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1623386174">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="533" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png 533w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-267x400.png 267w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-510x765.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb.png 736w" sizes="auto, (max-width: 533px) 100vw, 533px">						
+                                 </div>
+                                 <style>
+                                    #image_1623386174 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-199947246" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1129626557">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="194" height="400" src="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png" class="attachment-medium size-medium" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png 194w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-387x800.png 387w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-768x1587.png 768w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-743x1536.png 743w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-510x1054.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264.png 886w" sizes="auto, (max-width: 194px) 100vw, 194px">						
+                                 </div>
+                                 <style>
+                                    #image_1129626557 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row" id="row-1842220973">
+                        <div id="col-1743482627" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1289255964">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img fetchpriority="high" decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_1289255964 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-871507339" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_2075466570">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_2075466570 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1886193285" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1519044219">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_1519044219 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1496725076" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_2074364317">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="533" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png 533w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-267x400.png 267w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-510x765.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb.png 736w" sizes="auto, (max-width: 533px) 100vw, 533px">						
+                                 </div>
+                                 <style>
+                                    #image_2074364317 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1454587436" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1887719728">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="194" height="400" src="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png" class="attachment-medium size-medium" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png 194w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-387x800.png 387w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-768x1587.png 768w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-743x1536.png 743w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-510x1054.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264.png 886w" sizes="auto, (max-width: 194px) 100vw, 194px">						
+                                 </div>
+                                 <style>
+                                    #image_1887719728 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row" id="row-1691407233">
+                        <div id="col-781513546" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_576732835">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img fetchpriority="high" decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/221d772c2aa3aef3278b1e5b29d6943a48e89e96.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_576732835 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-779090995" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1247870283">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/1e0212bfbb3f76f904f80dbc901f48a025b03eb7.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_1247870283 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-1409507086" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_352560348">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img decoding="async" width="450" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-450x800.png 450w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-225x400.png 225w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc-510x906.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/d9df04cdeba77118bd3065bde7a2c2b7c5929fcc.png 736w" sizes="(max-width: 450px) 100vw, 450px">						
+                                 </div>
+                                 <style>
+                                    #image_352560348 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-264065337" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_995496710">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="533" height="800" src="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png" class="attachment-large size-large" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-533x800.png 533w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-267x400.png 267w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb-510x765.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/78e11b4b4d8165347b700051ebf88bafd2c16ccb.png 736w" sizes="auto, (max-width: 533px) 100vw, 533px">						
+                                 </div>
+                                 <style>
+                                    #image_995496710 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="col-913600589" class="col medium-1 small-12 large-1">
+                           <div class="col-inner">
+                              <div class="img has-hover x md-x lg-x y md-y lg-y" id="image_356240851">
+                                 <div class="img-inner image-cover dark" style="padding-top:200%;">
+                                    <img loading="lazy" decoding="async" width="194" height="400" src="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png" class="attachment-medium size-medium" alt="" srcset="http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-194x400.png 194w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-387x800.png 387w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-768x1587.png 768w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-743x1536.png 743w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264-510x1054.png 510w, http://localhost/wordpress/wp-content/uploads/2025/10/96f0acefa84ae5be2030ceca354e62dc1d21e264.png 886w" sizes="auto, (max-width: 194px) 100vw, 194px">						
+                                 </div>
+                                 <style>
+                                    #image_356240851 {
+                                    width: 100%;
+                                    }
+                                 </style>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <style>
+                     #section_491416221 {
+                     padding-top: 30px;
+                     padding-bottom: 30px;
+                     }
+                  </style>
+               </section>
+               <section class="section dark" id="section_2078000499">
+                  <div class="bg section-bg fill bg-fill bg-loaded ">
+                  </div>
+                  <div class="section-content relative">
+                  </div>
+                  <style>
+                     #section_2078000499 {
+                     padding-top: 30px;
+                     padding-bottom: 30px;
+                     background-color: rgb(40, 40, 40);
+                     }
+                  </style>
+               </section>
+            </div>
+         </div>
+      </div>
+   </div>
+</main>
+<?php get_footer(); ?>
